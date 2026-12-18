@@ -8,7 +8,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir --prefix=/install -r requirements.txt
 
 # Stage 2: Production
-FROM UBUNTU
+FROM python:3.12-slim
 
 WORKDIR /app
 
