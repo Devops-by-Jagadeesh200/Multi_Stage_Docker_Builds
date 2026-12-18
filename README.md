@@ -34,14 +34,14 @@ Multi-stage builds help remove unnecessary files and tools from the final image.
 # 4. Single-stage vs Multi-stage builds
 
 # Single-stage        	           
-One FROM statement
-Build and runtime together
-Can produce larger images
-More unnecessary dependencies
+1. One FROM statement
+2. Build and runtime together
+3. Can produce larger images
+4. More unnecessary dependencies
 
 # Multi-stage
-Multiple FROM statements
-Build and runtime separated
-Can produce smaller images
-Only required dependencies copied
+1. Multiple FROM statements
+2. Build and runtime separated
+3. Can produce smaller images
+4. Only required dependencies copied
 
