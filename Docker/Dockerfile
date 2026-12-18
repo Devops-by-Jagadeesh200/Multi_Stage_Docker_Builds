@@ -1,5 +1,5 @@
 # Stage 1: Build
-FROM UBUNTU
+FROM UBUNTU AS BUILD
 
 WORKDIR /app
 
