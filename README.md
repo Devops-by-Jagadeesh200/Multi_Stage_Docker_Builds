@@ -24,3 +24,17 @@ Multi-stage builds help remove unnecessary files and tools from the final image.
 # There are two stages:
 1. Build Stage: Installs dependencies and prepares the application.
 2. Final Stage: Copies only the required files and runs the application.
+
+# 3. Advantages of multi-stage builds
+Advantage	Explanation
+Smaller image	Removes unnecessary build tools
+Better security	Reduces unnecessary packages
+Faster deployment	Smaller images transfer faster
+Easy maintenance	Separates build and runtime environments
+
+# 4. Single-stage vs Multi-stage builds
+Single-stage	Multi-stage
+One FROM statement	Multiple FROM statements
+Build and runtime together	Build and runtime separated
+Can produce larger images	Can produce smaller images
+More unnecessary dependencies	Only required dependencies copied
